@@ -4,12 +4,16 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit31287efaa0d2a15c8677376d87cb3624
+class ComposerStaticInitba34a230a9a6c7922b442a9031e6ac28
 {
     public static $prefixLengthsPsr4 = array (
         'W' =>
         array (
             'WeDevs_WC_Conversion_Tracking\\Dependencies\\' => 43,
+        ),
+        'S' =>
+        array (
+            'StorePulse\\ConversionTracking\\' => 30,
         ),
         'C' =>
         array (
@@ -21,6 +25,10 @@ class ComposerStaticInit31287efaa0d2a15c8677376d87cb3624
         'WeDevs_WC_Conversion_Tracking\\Dependencies\\' =>
         array (
             0 => __DIR__ . '/../..' . '/dependencies',
+        ),
+        'StorePulse\\ConversionTracking\\' =>
+        array (
+            0 => __DIR__ . '/../..' . '/includes',
         ),
         'Composer\\Installers\\' =>
         array (
@@ -35,9 +43,9 @@ class ComposerStaticInit31287efaa0d2a15c8677376d87cb3624
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit31287efaa0d2a15c8677376d87cb3624::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit31287efaa0d2a15c8677376d87cb3624::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit31287efaa0d2a15c8677376d87cb3624::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInitba34a230a9a6c7922b442a9031e6ac28::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInitba34a230a9a6c7922b442a9031e6ac28::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInitba34a230a9a6c7922b442a9031e6ac28::$classMap;
 
         }, null, ClassLoader::class);
     }

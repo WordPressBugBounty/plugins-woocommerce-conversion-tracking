@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'tareq1988/woocommerce-conversion-tracking',
-        'pretty_version' => 'v2.1.6',
-        'version' => '2.1.6.0',
-        'reference' => '5097458cdafb906b846a8a25e700e18c6843fad1',
+        'pretty_version' => 'v3.0.0',
+        'version' => '3.0.0.0',
+        'reference' => '9c1268e692086ab681200596be13eea8e8e84179',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'tareq1988/woocommerce-conversion-tracking' => array(
-            'pretty_version' => 'v2.1.6',
-            'version' => '2.1.6.0',
-            'reference' => '5097458cdafb906b846a8a25e700e18c6843fad1',
+            'pretty_version' => 'v3.0.0',
+            'version' => '3.0.0.0',
+            'reference' => '9c1268e692086ab681200596be13eea8e8e84179',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
